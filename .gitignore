@@ -136,7 +136,7 @@ ENV/
 env.bak/
 venv.bak/
 
-# Customer Environments, manually added
+# Custom Environments, manually added
 ml_venv1
 
 # Spyder project settings
