@@ -139,6 +139,9 @@ venv.bak/
 # Custom Environments, manually added
 ml_venv1
 
+#customer folder to avoid
+artifacts/
+
 # Spyder project settings
 .spyderproject
 .spyproject
