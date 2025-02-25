@@ -1,5 +1,5 @@
 import sys
-from logger import logging
+from src.logger import logging
 
 def error_message_detail(error,error_detail:sys):
     _,_,exc_tb=error_detail.exc_info()
@@ -17,8 +17,7 @@ class CustomException(Exception):
     def __str__(self):
         return self.error_message
 
-"""
-this to run this py file standalon using command line for testing this code
+""" this to run this py file standalon using command line for testing this code
 
 if __name__ == "__main__":
 
@@ -28,6 +27,6 @@ if __name__ == "__main__":
         logging.info("Devide by 0")
         raise CustomException(e,sys)
 
-"""
+# """
 
         
