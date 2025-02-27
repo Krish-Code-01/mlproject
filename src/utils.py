@@ -53,7 +53,7 @@ def evaluate_models(X_train, y_train,X_test,y_test,models,param):      # for mod
     except Exception as e:
         raise CustomException(e, sys)
     
-def load_object(file_path):                 # used in predict_pipeline.
+def load_object(file_path):                 # used in predict_pipeline to load saved pickle file
     try:
         with open(file_path, "rb") as file_obj:         # "rb" load data in read byte mode
             return pickle.load(file_obj)
