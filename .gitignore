@@ -140,7 +140,7 @@ venv.bak/
 ml_venv1
 
 #customer folder to avoid
-artifacts/
+# artifacts/    # commenting as we want to include this as well
 
 # Spyder project settings
 .spyderproject
